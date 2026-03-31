@@ -1,0 +1,33 @@
+{
+  "name": "mkd-media-intelligence",
+  "version": "1.0.0",
+  "description": "Automation complète — veille géopolitique africaine → scripts vidéo JSON",
+  "type": "module",
+  "main": "src/cli/index.js",
+  "bin": {
+    "mkd": "./src/cli/index.js"
+  },
+  "scripts": {
+    "start": "node src/cli/index.js",
+    "generate": "node src/cli/index.js generate",
+    "schedule": "node src/cli/index.js schedule",
+    "dashboard": "node src/cli/index.js dashboard",
+    "fetch": "node src/cli/index.js fetch",
+    "dev": "node --watch src/cli/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.3",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "dotenv": "^16.4.7",
+    "inquirer": "^12.5.0",
+    "node-cron": "^3.0.3",
+    "ora": "^8.2.0",
+    "rss-parser": "^3.13.0",
+    "table": "^6.9.0",
+    "winston": "^3.17.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
